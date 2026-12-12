@@ -195,9 +195,6 @@ cd C:\Users\Maxxx\source\repos\AgentShared
 | RPAWriter2 (VSIX) | `RPAWriter2\RPAWriter2.csproj` | `AgentToolkit` + `AgentToolkit.Wpf` → `1.20.0.1` (сейчас `1.19.1.3`). |
 | RPAWriter2 — RPA-слой | `RPAWriter2\Agent.Rpa\Agent.Rpa.csproj` | `AgentToolkit` → `1.20.0.1` (сейчас `1.18.0`). |
 | RPAWriter2 — тесты | `RPAWriter2\RPAWriter.Tests\RPAWriter.Tests.csproj` | `AgentToolkit` → `1.20.0.1` (сейчас `1.18.0`). |
-| AI-RPA — чат | `C:\Users\Maxxx\Desktop\AI-RPA\RPA.Chat\RPA.Chat.csproj` | `AgentToolkit` + `AgentToolkit.Wpf` → `1.20.0.1` (сейчас `1.19.1`). |
-| AI-RPA — общий слой | `C:\Users\Maxxx\Desktop\AI-RPA\RPA.Shared\RPA.Shared.csproj` | `AgentToolkit` → `1.20.0.1` (сейчас `1.19.1`). |
-| AI-RPA — студия | `C:\Users\Maxxx\Desktop\AI-RPA\AiRpaStudio\AiRpaStudio.csproj` | `HintPath` `..\packages\AgentToolkit.1.19.1.3\...` → `1.20.0.1`; то же для `AgentToolkit.Wpf`; положить/распаковать новые `.nupkg` в `..\packages\`. |
 | VibeCoder (опционально) | `VibeCoder\VibeCoder\VibeCoder.csproj`, `VibeCoder.Core\VibeCoder.Core.csproj` | `AgentToolkit` → `1.20.0.1` (сейчас `1.14.0`). |
 | smoke (опционально) | `AgentShared\smoke\smoke.csproj` | `AgentToolkit` → `1.20.0.1` (сейчас `1.8.0`). |
 
@@ -209,7 +206,7 @@ cd C:\Users\Maxxx\source\repos\AgentShared
 2. Правка `Directory.Build.props` → `1.20.0`.
 3. Сборка + упаковка `AgentToolkit` / `AgentToolkit.Wpf` → `1.20.0.1` в `feed\`.
 4. Обновление `PackageReference`/`HintPath` у потребителей (раздел 7).
-5. Полная сборка RPAWriter2 + AI-RPA, ручная проверка сценариев (раздел 5).
+5. Полная сборка RPAWriter2, ручная проверка сценариев (раздел 5).
 6. Прогон тестов `RPAWriter.Tests`.
 
 ---
